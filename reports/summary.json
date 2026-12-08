@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-12-08T12:00:00Z",
+  "grace_hours": 24,
+  "events_loaded": 2019,
+  "ledger_loaded": 1816,
+  "replayed_events_removed": 1,
+  "replayed_entries_removed": 1,
+  "visible_payments": 2017,
+  "finding_rows": 14,
+  "affected_references": 13,
+  "by_code": {
+    "MISSING_DEBIT": 4,
+    "AMOUNT_MISMATCH": 2,
+    "MULTIPLE_DEBITS": 2,
+    "DEBIT_ON_NON_SUCCESS": 3,
+    "UNMATCHED_LEDGER": 1,
+    "CURRENCY_MISMATCH": 2
+  },
+  "runtime": {
+    "python": "3.13.15",
+    "sqlite": "3.50.4"
+  },
+  "sources_sha256": {
+    "ledger_entries.csv": "6952f1059f533e7e20d74e123389c363013b25b33759c94d3cdf56974ad15487",
+    "payment_events.csv": "10e12df9c893cf10c97f9e534408ae636a26cc0b672061447eafbf5a6eb9f1da"
+  }
+}
